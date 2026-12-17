@@ -1,0 +1,4 @@
+results/codeql-db/
+__pycache__/
+*.pem
+results/scan.log
